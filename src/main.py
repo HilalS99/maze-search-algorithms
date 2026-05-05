@@ -1,13 +1,12 @@
 import os
 import time
 
-# Kendi yazdığımız modüllerden import ediyoruz
 from search import breadth_first_graph_search, depth_first_graph_search, iterative_deepening_search
 from algorithms import MazeProblem
 from utils import print_maze_with_path, parse_moving_ai_map, find_valid_start_goal, parse_txt_maze
 
 # =====================================================================
-# PATH CONFIGURATION (Klasör Yolları)
+# PATH CONFIGURATION 
 # =====================================================================
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(BASE_DIR, 'data')
